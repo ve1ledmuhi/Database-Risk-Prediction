@@ -1,0 +1,36 @@
+{
+  "rows": 100000,
+  "columns": 7,
+  "column_names": [
+    "age",
+    "bmi",
+    "glucose_level",
+    "physical_activity_level",
+    "family_history",
+    "smoker",
+    "at_risk_diabetes"
+  ],
+  "dtypes": {
+    "age": "int64",
+    "bmi": "float64",
+    "glucose_level": "float64",
+    "physical_activity_level": "str",
+    "family_history": "int64",
+    "smoker": "int64",
+    "at_risk_diabetes": "int64"
+  },
+  "missing_values": {
+    "age": 0,
+    "bmi": 0,
+    "glucose_level": 0,
+    "physical_activity_level": 0,
+    "family_history": 0,
+    "smoker": 0,
+    "at_risk_diabetes": 0
+  },
+  "duplicate_rows": 6,
+  "target_distribution": {
+    "0": 79269,
+    "1": 20731
+  }
+}

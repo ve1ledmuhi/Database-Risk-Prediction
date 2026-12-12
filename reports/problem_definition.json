@@ -1,0 +1,11 @@
+{
+  "target": "at_risk_diabetes",
+  "classes": {
+    "0": "not labelled at risk",
+    "1": "labelled at risk"
+  },
+  "problem_type": "supervised binary classification",
+  "intended_users": "educational/research audience",
+  "primary_selection_metric": "validation ROC-AUC",
+  "important_limit": "not a medical diagnostic or screening device"
+}

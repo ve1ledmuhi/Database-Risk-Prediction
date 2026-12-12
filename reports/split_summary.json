@@ -1,0 +1,10 @@
+{
+  "train": 69995,
+  "validation": 14999,
+  "test": 15000,
+  "train_percent": 70.0,
+  "validation_percent": 15.0,
+  "test_percent": 15.0,
+  "random_state": 42,
+  "stratified": true
+}

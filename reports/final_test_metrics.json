@@ -1,0 +1,47 @@
+{
+  "selected_model": "Tuned Random Forest",
+  "threshold": 0.5,
+  "test_rows": 15000,
+  "roc_auc": 0.9605953691258834,
+  "accuracy": 0.9100666666666667,
+  "precision": 0.7447873227689742,
+  "recall": 0.8614147909967845,
+  "f1": 0.7988668555240793,
+  "confusion_matrix_labels_0_then_1": [
+    [
+      10972,
+      918
+    ],
+    [
+      431,
+      2679
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9622029290537578,
+      "recall": 0.9227922624053827,
+      "f1-score": 0.9420856051174172,
+      "support": 11890.0
+    },
+    "1": {
+      "precision": 0.7447873227689742,
+      "recall": 0.8614147909967845,
+      "f1-score": 0.7988668555240793,
+      "support": 3110.0
+    },
+    "accuracy": 0.9100666666666667,
+    "macro avg": {
+      "precision": 0.853495125911366,
+      "recall": 0.8921035267010836,
+      "f1-score": 0.8704762303207483,
+      "support": 15000.0
+    },
+    "weighted avg": {
+      "precision": 0.9171254266840461,
+      "recall": 0.9100666666666667,
+      "f1-score": 0.9123915843683985,
+      "support": 15000.0
+    }
+  }
+}

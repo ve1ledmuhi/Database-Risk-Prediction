@@ -1,0 +1,27 @@
+{
+  "owner": "Yasin Ghulam Muhiuddin",
+  "selected_model": "Tuned Random Forest",
+  "features": [
+    "age",
+    "bmi",
+    "glucose_level",
+    "family_history",
+    "smoker",
+    "physical_activity_level"
+  ],
+  "target": "at_risk_diabetes",
+  "threshold": 0.5,
+  "random_state": 42,
+  "python": "3.12.3",
+  "pandas": "3.0.1",
+  "numpy": "1.26.4",
+  "scikit_learn": "1.4.1.post1",
+  "random_forest_best_params": {
+    "model__n_estimators": 80,
+    "model__min_samples_split": 10,
+    "model__min_samples_leaf": 2,
+    "model__max_features": "sqrt",
+    "model__max_depth": 14
+  },
+  "warning": "Educational model only; not for diagnosis or clinical decisions."
+}
